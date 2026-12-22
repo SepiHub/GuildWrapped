@@ -4,7 +4,7 @@
 
   // Site version, shown at the bottom right. Bump it with every site change (see CHANGELOG.md), and use the same
   // value for the ?v= stamps on style.css and app.js in index.html.
-  var SITE_VERSION = "1.0.0";
+  var SITE_VERSION = "1.0.1";
   var DATA = { v: 1, chars: [] };
   var MAX_ARTS = 6, SLIDE_MS = 6500;
   var YEAR = new Date().getFullYear();
@@ -341,7 +341,7 @@
       hit), stickersFor(themeKey(c)));
   }
   function renderShell() {
-    var eyebrow = h("div", { class: "eyebrow-row" }); eyebrow.innerHTML = PAW; eyebrow.append("Gay Furries of Azeroth");
+    var eyebrow = h("div", { class: "eyebrow-row" }); eyebrow.innerHTML = PAW; eyebrow.append("World of Warcraft guild");
     countEl = h("span", { class: "count", text: "Loading the guild…" });
     gridEl = h("div", { class: "grid" });
     root.innerHTML = "";

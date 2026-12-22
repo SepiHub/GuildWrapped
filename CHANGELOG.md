@@ -3,6 +3,10 @@
 The site version shows at the bottom right of the page. New features bump the middle number, fixes and small
 tweaks bump the last one. Adding or updating characters doesn't change the site version.
 
+## 1.0.1 (2026-12-22)
+
+- Simpler page header and description.
+
 ## 1.0.0 (2026-11-10)
 
 First numbered version. What the site does at this point:

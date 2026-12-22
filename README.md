@@ -1,6 +1,6 @@
 # Guild Wrapped
 
-Character cards and a story-style yearly recap ("Wrapped") for the **Gay Furries of Azeroth** guild on WoW: Forever.
+Character cards and a story-style yearly recap ("Wrapped") for a World of Warcraft: Forever guild.
 Every guildmate who sends in art of their character gets a card; tapping it plays their year in the guild, slide by
 slide, then moves on to the next guildmate.
 
